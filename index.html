@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipbook Viewer</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/css/viewer.css">
+</head>
+<body>
+    <div id="flipbook-container">
+        <div id="viewer-area">
+            <button id="nav-prev" class="nav-button nav-left" title="前へ (←)">
+                <span class="nav-icon">&#9664;</span>
+            </button>
+            <div id="flipbook-wrapper">
+                <div id="flipbook"></div>
+            </div>
+            <button id="nav-next" class="nav-button nav-right" title="次へ (→)">
+                <span class="nav-icon">&#9654;</span>
+            </button>
+        </div>
+        <div id="toolbar">
+            <div class="toolbar-group">
+                <button id="btn-first" class="toolbar-btn" title="先頭へ (Home)"><span>|&#9664;</span></button>
+                <button id="btn-prev" class="toolbar-btn" title="前へ (←)"><span>&#9664;</span></button>
+                <button id="btn-next" class="toolbar-btn" title="次へ (→)"><span>&#9654;</span></button>
+                <button id="btn-last" class="toolbar-btn" title="末尾へ (End)"><span>&#9654;|</span></button>
+            </div>
+            <div class="toolbar-group slider-group">
+                <span id="page-current" class="page-number">1</span>
+                <input type="range" id="page-slider" min="1" max="100" value="1">
+                <span id="page-total" class="page-number">/ 100</span>
+            </div>
+            <div class="toolbar-group">
+                <button id="btn-zoom-out" class="toolbar-btn" title="縮小 (-)"><span>&#8722;</span></button>
+                <span id="zoom-level" class="zoom-display">100%</span>
+                <button id="btn-zoom-in" class="toolbar-btn" title="拡大 (+)"><span>+</span></button>
+                <button id="btn-zoom-reset" class="toolbar-btn" title="リセット (0)"><span>&#8634;</span></button>
+            </div>
+        </div>
+    </div>
+    <div id="error-overlay" class="hidden">
+        <div id="error-message"></div>
+    </div>
+    <div id="loading-overlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">読み込み中...</div>
+    </div>
+    <script>window.FLIPBOOK_MANIFEST={"manifestVersion":"1.0","pageCount":15,"binding":"left","pages":["assets/pages/page_0001.jpg","assets/pages/page_0002.jpg","assets/pages/page_0003.jpg","assets/pages/page_0004.jpg","assets/pages/page_0005.jpg","assets/pages/page_0006.jpg","assets/pages/page_0007.jpg","assets/pages/page_0008.jpg","assets/pages/page_0009.jpg","assets/pages/page_0010.jpg","assets/pages/page_0011.jpg","assets/pages/page_0012.jpg","assets/pages/page_0013.jpg","assets/pages/page_0014.jpg","assets/pages/page_0015.jpg"],"pageRatio":0.7081718151170068,"defaultZoom":1,"minZoom":0.5,"maxZoom":3};</script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/turn.min.js"></script>
+    <script src="assets/js/viewer.js"></script>
+</body>
+</html>
